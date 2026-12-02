@@ -1,164 +1,164 @@
 {
-  "updated": "2026-12-01T07:22:00Z",
+  "updated": "2026-12-02T05:04:33Z",
   "data": {
     "sp": {
-      "price": 7344.73,
-      "chgPct": 0.65,
+      "price": 7404.2,
+      "chgPct": 0.9,
       "src": "GHA"
     },
     "ndq": {
-      "price": 24479.21,
-      "chgPct": 1.45,
+      "price": 24800.05,
+      "chgPct": 1.38,
       "src": "GHA"
     },
     "dji": {
-      "price": 50823.73,
-      "chgPct": 0.1,
+      "price": 50935.33,
+      "chgPct": 0.27,
       "src": "GHA"
     },
     "inr": {
-      "price": 92.05,
-      "chgPct": -0.26,
+      "price": 92.9,
+      "chgPct": 0.45,
       "src": "GHA"
     },
     "crude": {
-      "price": 83.94,
-      "chgPct": 0.39,
+      "price": 86.66,
+      "chgPct": 3.46,
       "src": "GHA"
     },
     "gold": {
-      "price": 3672.8,
-      "chgPct": 0.23,
+      "price": 3629.0,
+      "chgPct": -1.08,
       "src": "GHA"
     },
     "silver": {
-      "price": 43.99,
-      "chgPct": 0.7,
+      "price": 43.34,
+      "chgPct": -1.14,
       "src": "GHA"
     },
     "n50": {
-      "price": 25898.9,
-      "chgPct": -0.28,
+      "price": 25601.5,
+      "chgPct": -1.13,
       "src": "GHA"
     },
     "bn": {
-      "price": 64300.95,
-      "chgPct": 0.33,
+      "price": 63430.9,
+      "chgPct": -1.15,
       "src": "GHA"
     },
     "sx": {
-      "price": 84603.99,
-      "chgPct": -0.49,
+      "price": 83513.94,
+      "chgPct": -1.15,
       "src": "GHA"
     },
     "fn": {
-      "price": 28882.3,
-      "chgPct": 0.25,
+      "price": 28530.25,
+      "chgPct": -1.02,
       "src": "GHA"
     },
     "vix": {
-      "price": 16.03,
-      "chgPct": -1.11,
+      "price": 16.15,
+      "chgPct": 2.18,
       "src": "GHA"
     },
     "t_RELIANCE": {
-      "price": 1371.0,
-      "chgPct": -0.9,
+      "price": 1345.0,
+      "chgPct": -1.76,
       "src": "GHA"
     },
     "t_HDFCBANK": {
-      "price": 867.7,
-      "chgPct": -0.75,
+      "price": 851.75,
+      "chgPct": -1.88,
       "src": "GHA"
     },
     "t_ICICIBANK": {
-      "price": 1652.4,
-      "chgPct": -1.94,
+      "price": 1639.9,
+      "chgPct": -0.37,
       "src": "GHA"
     },
     "t_INFY": {
-      "price": 1161.8,
-      "chgPct": -1.91,
+      "price": 1153.6,
+      "chgPct": -1.96,
       "src": "GHA"
     },
     "t_TCS": {
-      "price": 2577.0,
-      "chgPct": -0.89,
+      "price": 2529.0,
+      "chgPct": -3.66,
       "src": "GHA"
     },
     "t_AIRTEL": {
-      "price": 2101.9,
-      "chgPct": -2.07,
+      "price": 2059.8,
+      "chgPct": -1.79,
       "src": "GHA"
     },
     "t_ITC": {
-      "price": 308.35,
-      "chgPct": -0.71,
+      "price": 304.8,
+      "chgPct": -1.12,
       "src": "GHA"
     },
     "t_SBI": {
-      "price": 1139.1,
-      "chgPct": -2.18,
+      "price": 1126.6,
+      "chgPct": -0.8,
       "src": "GHA"
     },
     "t_KOTAK": {
-      "price": 520.0,
-      "chgPct": 1.65,
+      "price": 516.4,
+      "chgPct": -0.63,
       "src": "GHA"
     },
     "t_LT": {
-      "price": 4141.4,
-      "chgPct": -1.4,
+      "price": 4119.7,
+      "chgPct": -0.31,
       "src": "GHA"
     },
     "u_AAPL": {
-      "price": 354.0,
-      "chgPct": -1.47,
+      "price": 351.19,
+      "chgPct": -0.79,
       "src": "GHA"
     },
     "u_MSFT": {
-      "price": 487.2,
-      "chgPct": -1.77,
+      "price": 475.46,
+      "chgPct": -2.25,
       "src": "GHA"
     },
     "u_NVDA": {
-      "price": 152.55,
-      "chgPct": 1.84,
+      "price": 156.67,
+      "chgPct": 2.67,
       "src": "GHA"
     },
     "u_AMZN": {
-      "price": 258.74,
-      "chgPct": 1.45,
+      "price": 262.48,
+      "chgPct": 0.68,
       "src": "GHA"
     },
     "u_GOOGL": {
-      "price": 295.16,
-      "chgPct": 6.96,
+      "price": 299.98,
+      "chgPct": 1.69,
       "src": "GHA"
     },
     "u_META": {
-      "price": 633.47,
-      "chgPct": 0.63,
+      "price": 647.97,
+      "chgPct": 2.28,
       "src": "GHA"
     },
     "u_TSLA": {
-      "price": 413.73,
-      "chgPct": 3.73,
+      "price": 424.46,
+      "chgPct": 2.92,
       "src": "GHA"
     },
     "u_BRK": {
-      "price": 574.12,
-      "chgPct": -1.51,
+      "price": 573.72,
+      "chgPct": -0.19,
       "src": "GHA"
     },
     "u_JPM": {
-      "price": 322.31,
-      "chgPct": -0.74,
+      "price": 324.11,
+      "chgPct": 0.33,
       "src": "GHA"
     },
     "u_UNH": {
-      "price": 355.13,
-      "chgPct": 0.92,
+      "price": 350.6,
+      "chgPct": -1.13,
       "src": "GHA"
     }
   },
