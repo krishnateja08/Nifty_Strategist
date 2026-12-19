@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:57:54Z",
+  "updated": "2026-12-19T03:44:29Z",
   "data": {
     "sp": {
       "price": 7301.33,
@@ -17,8 +17,8 @@
       "src": "GHA"
     },
     "inr": {
-      "price": 92.29,
-      "chgPct": 0.01,
+      "price": 92.31,
+      "chgPct": 0.03,
       "src": "GHA"
     },
     "crude": {
@@ -47,8 +47,8 @@
       "src": "GHA"
     },
     "sx": {
-      "price": 83912.12,
-      "chgPct": 0.46,
+      "price": 83654.4,
+      "chgPct": 0.15,
       "src": "GHA"
     },
     "fn": {
@@ -58,7 +58,7 @@
     },
     "vix": {
       "price": 13.39,
-      "chgPct": -5.49,
+      "chgPct": -5.5,
       "src": "GHA"
     },
     "t_RELIANCE": {
