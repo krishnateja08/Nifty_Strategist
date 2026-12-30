@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:55:20Z",
+  "updated": "2026-12-30T12:24:48Z",
   "data": {
     "sp": {
       "price": 7393.4,
@@ -12,153 +12,153 @@
       "src": "GHA"
     },
     "dji": {
-      "price": 50455.9,
+      "price": 50455.94,
       "chgPct": -0.05,
       "src": "GHA"
     },
     "inr": {
-      "price": 93.67,
-      "chgPct": 0.11,
+      "price": 93.68,
+      "chgPct": 0.12,
       "src": "GHA"
     },
     "crude": {
-      "price": 77.99,
-      "chgPct": -3.6,
+      "price": 76.88,
+      "chgPct": -1.44,
       "src": "GHA"
     },
     "gold": {
-      "price": 3559.7,
-      "chgPct": -1.63,
+      "price": 3546.0,
+      "chgPct": -0.55,
       "src": "GHA"
     },
     "silver": {
-      "price": 41.22,
-      "chgPct": -3.43,
+      "price": 41.03,
+      "chgPct": -0.71,
       "src": "GHA"
     },
     "n50": {
-      "price": 25421.6,
-      "chgPct": 0.79,
+      "price": 25078.65,
+      "chgPct": -0.57,
       "src": "GHA"
     },
     "bn": {
-      "price": 63262.05,
-      "chgPct": 0.73,
+      "price": 62653.45,
+      "chgPct": -0.24,
       "src": "GHA"
     },
     "sx": {
-      "price": 82804.9,
-      "chgPct": 1.1,
+      "price": 81642.69,
+      "chgPct": -0.32,
       "src": "GHA"
     },
     "fn": {
-      "price": 28433.4,
-      "chgPct": 0.72,
+      "price": 27855.5,
+      "chgPct": -1.33,
       "src": "GHA"
     },
     "vix": {
-      "price": 12.63,
-      "chgPct": -3.68,
+      "price": 13.39,
+      "chgPct": 2.08,
       "src": "GHA"
     },
     "t_RELIANCE": {
-      "price": 1226.4,
-      "chgPct": 0.77,
+      "price": 1220.7,
+      "chgPct": 0.3,
       "src": "GHA"
     },
     "t_HDFCBANK": {
-      "price": 849.9,
-      "chgPct": 0.11,
+      "price": 831.8,
+      "chgPct": -2.03,
       "src": "GHA"
     },
     "t_ICICIBANK": {
-      "price": 1652.2,
-      "chgPct": 0.71,
+      "price": 1612.0,
+      "chgPct": -1.74,
       "src": "GHA"
     },
     "t_INFY": {
-      "price": 1094.4,
-      "chgPct": 0.94,
+      "price": 1088.0,
+      "chgPct": 0.35,
       "src": "GHA"
     },
     "t_TCS": {
-      "price": 2497.8,
-      "chgPct": 1.54,
+      "price": 2432.4,
+      "chgPct": -1.12,
       "src": "GHA"
     },
     "t_AIRTEL": {
-      "price": 1967.0,
-      "chgPct": 1.14,
+      "price": 1957.0,
+      "chgPct": 0.62,
       "src": "GHA"
     },
     "t_ITC": {
-      "price": 299.9,
-      "chgPct": 0.72,
+      "price": 293.1,
+      "chgPct": -1.56,
       "src": "GHA"
     },
     "t_SBI": {
-      "price": 1089.0,
-      "chgPct": 0.46,
+      "price": 1071.7,
+      "chgPct": -1.13,
       "src": "GHA"
     },
     "t_KOTAK": {
-      "price": 524.6,
-      "chgPct": 1.76,
+      "price": 506.3,
+      "chgPct": -1.79,
       "src": "GHA"
     },
     "t_LT": {
-      "price": 4238.2,
-      "chgPct": 1.32,
+      "price": 4187.5,
+      "chgPct": 0.11,
       "src": "GHA"
     },
     "u_AAPL": {
       "price": 343.4,
-      "chgPct": -0.09,
+      "chgPct": 0.0,
       "src": "GHA"
     },
     "u_MSFT": {
       "price": 461.84,
-      "chgPct": -0.63,
+      "chgPct": -0.05,
       "src": "GHA"
     },
     "u_NVDA": {
       "price": 140.11,
-      "chgPct": -1.27,
+      "chgPct": 0.19,
       "src": "GHA"
     },
     "u_AMZN": {
       "price": 273.99,
-      "chgPct": 0.02,
+      "chgPct": -0.09,
       "src": "GHA"
     },
     "u_GOOGL": {
       "price": 285.55,
-      "chgPct": -1.58,
+      "chgPct": 0.31,
       "src": "GHA"
     },
     "u_META": {
       "price": 722.07,
-      "chgPct": -0.81,
+      "chgPct": 0.16,
       "src": "GHA"
     },
     "u_TSLA": {
       "price": 384.24,
-      "chgPct": -0.14,
+      "chgPct": 0.17,
       "src": "GHA"
     },
     "u_BRK": {
       "price": 590.88,
-      "chgPct": 0.29,
+      "chgPct": 0.06,
       "src": "GHA"
     },
     "u_JPM": {
       "price": 311.19,
-      "chgPct": -0.07,
+      "chgPct": 0.02,
       "src": "GHA"
     },
     "u_UNH": {
       "price": 353.85,
-      "chgPct": -0.21,
+      "chgPct": -0.02,
       "src": "GHA"
     }
   },
