@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-31T15:50:01Z",
+  "updated": "2026-12-31T21:37:29Z",
   "data": {
     "sp": {
-      "price": 7261.38,
-      "chgPct": -0.96,
+      "price": 7265.61,
+      "chgPct": -0.9,
       "src": "GHA"
     },
     "ndq": {
-      "price": 24441.84,
-      "chgPct": -1.16,
+      "price": 24493.17,
+      "chgPct": -0.95,
       "src": "GHA"
     },
     "dji": {
-      "price": 49495.16,
-      "chgPct": -0.94,
+      "price": 49520.78,
+      "chgPct": -0.88,
       "src": "GHA"
     },
     "inr": {
@@ -43,7 +43,7 @@
     },
     "vix": {
       "price": 13.39,
-      "chgPct": 0.32,
+      "chgPct": 0.31,
       "src": "GHA"
     },
     "t_RELIANCE": {
@@ -97,53 +97,53 @@
       "src": "GHA"
     },
     "u_AAPL": {
-      "price": 337.38,
-      "chgPct": -0.74,
+      "price": 337.33,
+      "chgPct": -0.76,
       "src": "GHA"
     },
     "u_MSFT": {
-      "price": 456.73,
-      "chgPct": -1.04,
+      "price": 457.31,
+      "chgPct": -0.92,
       "src": "GHA"
     },
     "u_NVDA": {
-      "price": 135.14,
-      "chgPct": -0.62,
+      "price": 134.85,
+      "chgPct": -0.83,
       "src": "GHA"
     },
     "u_AMZN": {
-      "price": 269.32,
-      "chgPct": -0.95,
+      "price": 270.02,
+      "chgPct": -0.69,
       "src": "GHA"
     },
     "u_GOOGL": {
-      "price": 279.42,
-      "chgPct": -0.91,
+      "price": 281.25,
+      "chgPct": -0.27,
       "src": "GHA"
     },
     "u_META": {
-      "price": 698.16,
-      "chgPct": -0.97,
+      "price": 703.13,
+      "chgPct": -0.27,
       "src": "GHA"
     },
     "u_TSLA": {
-      "price": 385.78,
-      "chgPct": -0.26,
+      "price": 389.99,
+      "chgPct": 0.82,
       "src": "GHA"
     },
     "u_BRK": {
-      "price": 585.61,
-      "chgPct": -0.96,
+      "price": 587.01,
+      "chgPct": -0.72,
       "src": "GHA"
     },
     "u_JPM": {
-      "price": 305.58,
-      "chgPct": -0.9,
+      "price": 305.29,
+      "chgPct": -0.99,
       "src": "GHA"
     },
     "u_UNH": {
-      "price": 349.29,
-      "chgPct": 0.08,
+      "price": 350.1,
+      "chgPct": 0.32,
       "src": "GHA"
     }
   },
