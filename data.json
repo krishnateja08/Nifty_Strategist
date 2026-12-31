@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-30T19:57:33Z",
+  "updated": "2026-12-31T00:50:56Z",
   "data": {
     "sp": {
-      "price": 7314.74,
-      "chgPct": -1.06,
+      "price": 7331.44,
+      "chgPct": -0.84,
       "src": "GHA"
     },
     "ndq": {
-      "price": 24639.9,
-      "chgPct": -1.19,
+      "price": 24729.82,
+      "chgPct": -0.83,
       "src": "GHA"
     },
     "dji": {
-      "price": 49908.86,
-      "chgPct": -1.08,
+      "price": 49962.51,
+      "chgPct": -0.97,
       "src": "GHA"
     },
     "inr": {
-      "price": 93.68,
+      "price": 93.67,
       "chgPct": 0.12,
       "src": "GHA"
     },
@@ -97,53 +97,53 @@
       "src": "GHA"
     },
     "u_AAPL": {
-      "price": 338.61,
-      "chgPct": -1.21,
+      "price": 339.98,
+      "chgPct": -0.81,
       "src": "GHA"
     },
     "u_MSFT": {
-      "price": 459.55,
-      "chgPct": -0.29,
+      "price": 462.17,
+      "chgPct": 0.28,
       "src": "GHA"
     },
     "u_NVDA": {
-      "price": 136.02,
-      "chgPct": -2.64,
+      "price": 136.67,
+      "chgPct": -2.18,
       "src": "GHA"
     },
     "u_AMZN": {
-      "price": 270.77,
-      "chgPct": -1.13,
+      "price": 271.84,
+      "chgPct": -0.74,
       "src": "GHA"
     },
     "u_GOOGL": {
-      "price": 281.15,
-      "chgPct": -1.03,
+      "price": 282.05,
+      "chgPct": -0.72,
       "src": "GHA"
     },
     "u_META": {
-      "price": 701.88,
-      "chgPct": -2.44,
+      "price": 705.19,
+      "chgPct": -1.98,
       "src": "GHA"
     },
     "u_TSLA": {
-      "price": 385.16,
-      "chgPct": 0.52,
+      "price": 387.54,
+      "chgPct": 1.15,
       "src": "GHA"
     },
     "u_BRK": {
-      "price": 591.67,
-      "chgPct": 0.18,
+      "price": 591.36,
+      "chgPct": 0.13,
       "src": "GHA"
     },
     "u_JPM": {
-      "price": 307.91,
-      "chgPct": -1.04,
+      "price": 308.22,
+      "chgPct": -0.94,
       "src": "GHA"
     },
     "u_UNH": {
-      "price": 349.76,
-      "chgPct": -1.2,
+      "price": 349.5,
+      "chgPct": -1.27,
       "src": "GHA"
     }
   },
